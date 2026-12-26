@@ -1,5 +1,5 @@
-mapColoring/CMakeCache.txt
-mapColoring/CMakeFiles/*
-cmake_install.cmake
-mapColoring/mapColoring
-mapColoring/Makefile
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+shortestDistances/a.out

@@ -1,0 +1,19 @@
+# Update solver path if using a local Gurobi/AMPL installation, or omit when running on NEOS.
+option solver gurobi;
+option gurobi_options "timing 1";
+# Optional early stopping (used for Dataset 2 / Map 8):
+# option gurobi_options "timing 1 bestobjstop 19000";
+
+solve;
+
+display _total_solve_time;
+display targPop;
+display z;
+display targDem;
+display sum{j in Districts} y[j];
+display maxDist;
+display maxCut;
+display sum{i in Units, k in Units: dist[i,k] == 1}(1 - s[i,k]);
+display sum{i in Units, k in Units: dist[i,k] == 1} s[i,k];
+display x;
+display y;
