@@ -1,33 +1,25 @@
 # Map Coloring
 
-#### **Model and Code Design by:** Benjamin Carman
-#### **With Help and Supervision from:** Dr. Vardges Melkonian
-#### *Designed and implemented as a part of tutorial studies in Operations Research*
+Python/GeoPandas script for rendering colored Ohio congressional district maps from AMPL/Gurobi solver outputs. Districts leaning Democrat are shaded in blue and districts leaning Republican are shaded in red.
 
-## Description
+## Dependencies
 
-### Overview
-The code in this directory serves to automatically generate colored maps for a state given a set of districts and the counties chosen to be in them. It does this by first assigning colors to each district based on its party leanings. A reddish hue corresponds to a Republican-leaning district and a blueish hue corresponds to a Democrat-leaning district. It then takes a county's location and recursively colors all pixels within that county's bordered region in the image the color of its corresponding district using the OpenCV3 library.
+- Python 3
+- `geopandas`, `pandas`, `matplotlib`, `numpy`
 
 ## Usage
 
-### Prerequisites
-* CMake and an updated C++ compiler
-* OpenCV3 for C++ installed
+```bash
+python MapColoring.py <shapefile.shp> <district_assignments.txt> <leans_democrat.txt> <join_key>
+```
 
-### Compiling and running mapColoring
-Compiling and running this application could depend on your systems and its requirements. Ensure you have a C++ compiler, CMake, and OpenCV3 installed on your computer. Then run the following:
+Example using the included Dataset 2 shapefile:
 
-    cmake .
-    make
-    ./mapColoring <image> <county-locations> <district-choices> <blues> <reds> <leansDemocrat>
+```bash
+python MapColoring.py shapefiles/dataset2/OH_countiesMixedPlacesGroupedPretty.shp district_assignments.txt leans_democrat.txt NEWNAME
+```
 
-where:
-* \<image\> is the state's map with each county colored white\
-* \<county-locations\> is a list of each county with a pixel coordinate pair located inside that county
-* \<district-choices\> is the output parameter 'c' of the AMPL model saying whether or not a county is in a given district
-* \<blues\> is a list of RBG values of various blue hues
-* \<reds\> is a list of RBG values of various red hues
-* \<leansDemocrat\> is the output parameter 'leansDemocrat' of the AMPL model saying whether or not a given district has more Democrat voters
+## Included Shapefiles
 
-Doing the above will then display and save a colored state map based on the choice of districts.
+- `shapefiles/dataset1/OH_countiesMixedPlacesGrouped3BiggestPretty.shp` — Ohio counties with the 3 most populous counties split (Dataset 1: Maps 6 & 7)
+- `shapefiles/dataset2/OH_countiesMixedPlacesGroupedPretty.shp` — Ohio counties with the 9 most populous counties split evenly (Dataset 2: Map 8)

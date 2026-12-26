@@ -1,0 +1,152 @@
+Gurobi 9.1.1: timing 1
+
+Times (seconds):
+Input =  0.037648
+Solve =  36055.8 (summed over threads)
+Output = 0.0861268
+Elapsed = 20958
+Gurobi 9.1.1: optimal solution; objective 23812
+55381098 simplex iterations
+139925 branch-and-cut nodes
+plus 3 simplex iterations for intbasis
+_total_solve_time = 36056
+
+targPop = 327143
+
+z = 23812
+
+targDem = 7
+
+sum{j in Districts} y[j] = 6
+
+maxDist = 5
+
+maxCut = 220
+
+sum{i in Units, k in Units: dist[i,k] == 1} (1 - s[i,k]) = 220
+
+sum{i in Units, k in Units: dist[i,k] == 1} s[i,k] = 304
+
+x [*,*]
+:             1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  :=
+Adams         0   1   .   .   .   0   .   .   .   .   .   .   .   .   0   .
+Allen         .   .   0   0   1   .   0   0   0   .   .   0   .   .   0   .
+Ashland       .   .   .   0   .   0   0   .   0   .   .   0   0   .   .   1
+Ashtabula     .   .   .   .   .   .   .   .   .   .   1   .   0   0   .   .
+Athens        0   0   0   0   .   0   0   .   .   0   .   1   0   .   0   .
+Auglaize      .   .   0   0   1   .   0   0   0   .   .   0   .   .   0   .
+Belmont       .   0   .   .   .   0   0   .   .   .   .   0   1   .   0   .
+Brown         0   1   .   .   .   0   .   .   .   .   .   .   .   .   0   .
+Butler        0   .   .   0   0   .   .   0   .   0   .   .   .   .   1   .
+C-Cuyahoga    .   .   .   0   0   .   0   .   0   .   0   .   0   1   .   0
+C-Franklin    0   0   0   0   .   1   0   .   .   0   .   0   .   .   0   .
+C-Hamilton    0   0   .   .   .   0   .   0   .   1   .   .   .   .   0   .
+Carroll       .   0   .   .   .   0   0   .   .   .   .   0   1   .   0   .
+Champaign     .   .   0   0   1   .   0   0   0   .   .   0   .   .   0   .
+Clark         0   .   .   1   0   .   .   0   .   0   .   .   .   .   0   .
+Clermont      0   1   .   .   .   0   .   .   .   .   .   .   .   .   0   .
+Clinton       0   1   0   0   .   0   .   .   .   0   .   0   .   .   0   .
+Columbiana    .   0   .   .   .   0   0   .   .   .   .   0   1   .   0   .
+Coshocton     .   .   .   0   .   0   0   .   0   .   .   1   0   .   .   0
+Crawford      .   .   1   0   0   .   0   0   0   .   .   0   .   .   0   .
+Darke         0   .   .   0   1   .   .   0   .   0   .   .   .   .   0   .
+Defiance      .   .   .   0   1   .   .   0   0   .   .   .   .   .   .   .
+Delaware      .   .   1   0   .   0   0   .   .   .   .   0   .   .   0   .
+Erie          .   .   1   0   0   .   0   0   0   .   0   0   .   .   0   0
+Fairfield     0   0   0   0   .   0   .   .   .   0   .   1   .   .   0   .
+Fayette       0   1   0   0   .   0   .   0   .   0   .   0   .   .   0   .
+Fulton        .   .   .   0   0   .   .   1   0   .   .   .   .   .   .   .
+Gallia        .   1   .   .   .   0   0   .   .   .   .   0   0   .   0   .
+Geauga        .   .   .   .   .   .   .   .   .   .   1   .   0   0   .   .
+Greene        1   .   .   .   .   .   .   0   .   0   .   .   .   .   0   .
+Guernsey      .   0   .   .   .   0   0   .   .   .   .   1   0   .   0   .
+Hancock       .   .   .   0   1   .   .   0   0   .   .   .   .   .   .   .
+Hardin        .   .   .   0   1   .   .   0   0   .   .   .   .   .   .   .
+Harrison      .   0   .   .   .   0   0   .   .   .   .   0   1   .   0   .
+Henry         .   .   .   0   0   .   .   1   0   .   .   .   .   .   .   .
+Highland      0   1   .   .   .   0   .   .   .   .   .   .   .   .   0   .
+Hocking       0   0   0   0   .   0   .   .   .   0   .   1   .   .   0   .
+Holmes        .   .   .   0   .   0   0   .   0   .   .   0   0   .   .   1
+Huron         .   .   1   0   0   0   0   0   0   .   .   0   0   .   0   0
+Jackson       .   1   .   .   .   0   0   .   .   .   .   0   0   .   0   .
+Jefferson     .   0   .   .   .   0   0   .   .   .   .   0   1   .   0   .
+Knox          .   .   .   0   .   0   0   .   0   .   .   0   0   .   .   1
+Lake          .   .   .   .   .   .   .   .   .   .   1   .   0   0   .   .
+Lawrence      .   1   .   .   .   0   0   .   .   .   .   0   0   .   0   .
+Licking       .   .   0   0   .   0   0   .   .   .   .   1   .   .   0   .
+Logan         .   .   0   0   1   .   0   0   0   .   .   0   .   .   0   .
+Lorain        .   .   0   0   0   0   1   0   0   .   0   0   0   .   0   0
+Lucas         .   .   .   0   0   .   0   1   0   .   0   .   .   .   .   0
+Madison       0   0   0   1   .   0   .   .   .   0   .   0   .   .   0   .
+Mahoning      .   0   .   .   .   0   0   .   .   .   0   0   1   0   0   0
+Marion        .   .   1   0   0   0   0   0   0   .   .   0   .   .   0   .
+Medina        .   .   .   0   .   0   1   .   0   .   0   0   0   .   .   0
+Meigs         .   0   .   .   .   0   0   .   .   .   .   1   0   .   0   .
+Mercer        0   .   0   0   1   .   0   0   0   0   .   0   .   .   0   .
+Miami         0   .   .   0   1   .   .   0   .   0   .   .   .   .   0   .
+Monroe        .   0   .   .   .   0   0   .   .   .   .   0   1   .   0   .
+Montgomery    1   .   .   .   .   .   .   0   .   0   .   .   .   .   0   .
+Morgan        0   0   0   0   .   0   .   .   .   0   .   1   .   .   0   .
+Morrow        .   .   1   0   .   0   0   .   .   .   .   0   .   .   0   .
+Muskingum     .   0   0   0   .   0   0   .   .   .   .   1   0   .   0   .
+NE-Cuyahoga   .   .   .   0   0   .   0   .   0   .   1   .   0   0   .   0
+NE-Franklin   0   0   0   0   .   1   0   .   .   0   .   0   .   .   0   .
+NE-Hamilton   0   0   .   .   .   0   .   0   .   1   .   .   .   .   0   .
+NW-Cuyahoga   .   .   .   0   0   .   1   .   0   .   0   .   0   0   .   0
+NW-Franklin   0   0   0   1   .   0   0   .   .   0   .   0   .   .   0   .
+NW-Hamilton   0   0   .   .   .   0   .   0   .   0   .   .   .   .   1   .
+Noble         .   0   .   .   .   0   0   .   .   .   .   1   0   .   0   .
+Ottawa        .   .   .   0   0   .   0   1   0   .   0   .   .   .   .   0
+Paulding      .   .   .   0   1   .   .   0   0   .   .   .   .   .   .   .
+Perry         0   0   0   0   .   0   .   .   .   0   .   1   .   .   0   .
+Pickaway      0   1   0   0   .   0   .   .   .   0   .   0   .   .   0   .
+Pike          0   1   .   .   .   0   .   .   .   .   .   .   .   .   0   .
+Portage       .   .   .   .   .   0   0   .   1   .   0   .   0   0   .   0
+Preble        1   .   .   0   0   .   .   0   .   0   .   .   .   .   0   .
+Putnam        .   .   .   0   1   .   .   0   0   .   .   .   .   .   .   .
+Richland      .   .   1   0   .   0   0   .   0   .   .   0   0   .   0   0
+Ross          0   1   0   0   .   0   .   .   .   0   .   0   .   .   0   .
+SE-Cuyahoga   .   .   .   0   0   .   0   .   0   .   0   .   0   1   .   0
+SE-Franklin   0   0   0   0   .   1   0   .   .   0   .   0   .   .   0   .
+SE-Hamilton   0   0   .   .   .   0   .   0   .   1   .   .   .   .   0   .
+SW-Cuyahoga   .   .   .   0   0   .   0   .   0   .   0   .   0   1   .   0
+SW-Franklin   0   0   0   1   .   0   0   .   .   0   .   0   .   .   0   .
+SW-Hamilton   0   0   .   .   .   0   .   0   .   1   .   .   .   .   0   .
+Sandusky      .   .   1   0   0   .   0   0   0   .   .   0   .   .   0   .
+Scioto        0   1   .   .   .   0   0   .   .   .   .   0   0   .   0   .
+Seneca        .   .   1   0   0   .   0   0   0   .   .   0   .   .   0   .
+Shelby        .   .   0   0   1   .   0   0   0   .   .   0   .   .   0   .
+Stark         .   .   .   0   .   0   0   .   0   .   0   0   0   0   .   1
+Summit        .   .   .   .   .   0   0   .   1   .   0   .   0   0   .   0
+Trumbull      .   .   .   .   .   0   .   .   .   .   0   .   1   0   .   0
+Tuscarawas    .   0   .   0   .   0   0   .   0   .   .   0   0   .   0   1
+Union         .   .   0   1   0   .   0   0   0   .   .   0   .   .   0   .
+VanWert       .   .   .   0   1   .   .   0   0   .   .   .   .   .   .   .
+Vinton        0   0   0   0   .   0   .   .   .   0   .   1   .   .   0   .
+Warren        0   0   .   .   .   .   .   0   .   0   .   .   .   .   1   .
+Washington    .   0   .   .   .   0   0   .   .   .   .   1   0   .   0   .
+Wayne         .   .   .   .   .   .   0   .   0   .   0   .   0   .   .   1
+Williams      .   .   .   0   0   .   .   1   0   .   .   .   .   .   .   .
+Wood          .   .   .   0   0   .   .   1   0   .   .   .   .   .   .   .
+Wyandot       .   .   .   0   1   .   .   0   0   .   .   .   .   .   .   .
+;
+
+y [*] :=
+ 1  0
+ 2  0
+ 3  0
+ 4  0
+ 5  0
+ 6  1
+ 7  0
+ 8  1
+ 9  1
+10  1
+11  1
+12  0
+13  0
+14  1
+15  0
+16  0
+;
+
